@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InsightLogger</string>
+
+    <!-- Main Activity -->
+    <string name="checking_permissions">Checking permissions...</string>
+    <string name="start_logging">Start Logging</string>
+    <string name="stop_logging">Stop Logging</string>
+    <string name="setup_permissions">Setup Permissions</string>
+    <string name="privacy_notice">All data is anonymized and encrypted. No personal information is collected.</string>
+
+    <!-- Consent Activity -->
+    <string name="consent_title">Privacy Consent</string>
+    <string name="consent_checkbox_text">I understand and consent to the data collection described above</string>
+    <string name="accept_and_continue">Accept &amp; Continue</string>
+    <string name="decline">Decline</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="withdraw_consent">Withdraw Consent</string>
+    <string name="view_collected_data">View Your Data</string>
+    <string name="export_data">Export Data</string>
+    <string name="delete_all_data">Delete All Data</string>
+
+    <!-- Notifications -->
+    <string name="logging_active">Logging Active</string>
+    <string name="collecting_data">Collecting anonymized behavioral data</string>
+
+    <!-- Permissions -->
+    <string name="usage_permission_required">Usage Access Permission Required</string>
+    <string name="usage_permission_description">This app needs usage access permission to track app usage for research purposes.</string>
+    <string name="location_permission_optional">Location Permission (Optional)</string>
+    <string name="location_permission_description">Location data helps with research but is optional. Only coarse location is used.</string>
+
+    <!-- Permission Setup -->
+    <string name="permission_setup_title">Permission Setup</string>
+    <string name="permission_setup_description">To collect behavioral insights, we need a few permissions. Follow the steps below:</string>
+    <string name="usage_access_step_title">Usage Access Permission</string>
+    <string name="usage_access_step_description">Required for tracking app usage patterns</string>
+    <string name="location_step_title">Location Access (Optional)</string>
+    <string name="location_step_description">Helps with location-based behavior analysis. Only coarse location is used.</string>
+    <string name="setup_complete_title">All Set!</string>
+    <string name="setup_complete_description">Youre ready to start collecting behavioral insights</string>
+
+    <!-- Data Categories -->
+    <string name="app_usage_data">App Usage Patterns</string>
+    <string name="screen_events">Screen On/Off Events</string>
+    <string name="connectivity_data">Network Connectivity</string>
+    <string name="battery_data">Battery Status</string>
+    <string name="location_data">Approximate Location</string>
+    <string name="sensor_data">Device Movement</string>
+
+    <!-- Privacy -->
+    <string name="privacy_title">Privacy &amp; Data Protection</string>
+    <string name="no_pii_collected">No personally identifiable information</string>
+    <string name="data_encrypted">All data is encrypted</string>
+    <string name="anonymous_id">Uses anonymous Firebase ID</string>
+    <string name="withdraw_anytime">Withdraw consent anytime</string>
+    <string name="research_only">Used for research purposes only</string>
+</resources>
